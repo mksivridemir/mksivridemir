@@ -1,4 +1,4 @@
-# Hi, I'm MKS! 👋
+# Hi, I'm MKS!
 
 🛰️ I am an electronics technician by profession and a hardware maker by heart. 
 
